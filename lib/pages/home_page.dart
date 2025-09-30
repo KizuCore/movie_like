@@ -89,8 +89,16 @@ class _HomePageState extends State<HomePage> {
               );
             },
           ),
+          IconButton(
+            tooltip: 'Liste des utilisateurs (SQLite)',
+            icon: const Icon(Icons.people),
+            onPressed: () {
+              Navigator.pushNamed(context, '/users');
+            },
+          ),
         ],
       ),
+
       body: Column(
         children: [
           Padding(
