@@ -96,6 +96,12 @@ class _HomePageState extends State<HomePage> {
               Navigator.pushNamed(context, '/users');
             },
           ),
+          IconButton(
+            tooltip: 'Ouvrir la caméra',
+            icon: const Icon(Icons.photo_camera),
+            onPressed: () => Navigator.pushNamed(context, '/camera'),
+          ),
+
         ],
       ),
 
